@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">GymManagementApp</string>
+    <string name="supabase_url">https://YOUR_PROJECT_ID.supabase.co</string>
+    <string name="supabase_api_key">YOUR_ANON_KEY</string>
+
+</resources>
